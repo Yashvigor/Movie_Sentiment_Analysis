@@ -1,0 +1,31 @@
+movie_title,review_text,sentiment
+The Shawshank Redemption,The story is beautiful and deeply inspiring. The performances are outstanding.,Positive
+The Dark Knight,A brilliant film with excellent acting and an unforgettable story.,Positive
+Inception,The visuals are stunning and the plot is incredibly clever.,Positive
+Forrest Gump,A heartwarming movie that made me laugh and cry.,Positive
+Interstellar,"Amazing music, powerful emotions, and breathtaking visuals.",Positive
+The Godfather,A masterpiece with superb performances and great direction.,Positive
+The Matrix,"Innovative, exciting, and surprisingly thought-provoking.",Positive
+Parasite,A smart and gripping film with excellent storytelling.,Positive
+Titanic,The romance feels moving and the soundtrack is wonderful.,Positive
+Coco,A lovely and emotional story with beautiful animation.,Positive
+Movie A,The plot is confusing and the acting is terrible.,Negative
+Movie B,A boring film that wastes a talented cast.,Negative
+Movie C,The dialogue is weak and the ending is disappointing.,Negative
+Movie D,I did not enjoy this movie at all. It was painfully slow.,Negative
+Movie E,"Poor direction, dull scenes, and an unconvincing story.",Negative
+Movie F,The characters are annoying and the jokes are not funny.,Negative
+Movie G,A complete waste of time with very little entertainment.,Negative
+Movie H,The special effects look cheap and the story makes no sense.,Negative
+Movie I,I expected much more. The film is not engaging.,Negative
+Movie J,The movie was disappointing and difficult to finish.,Negative
+Movie K,"The film has some good moments, but overall it is average.",Neutral
+Movie L,"The acting is decent, although the story is predictable.",Neutral
+Movie M,It was neither impressive nor terrible.,Neutral
+Movie N,The movie is okay for a one-time watch.,Neutral
+Movie O,"Some scenes are interesting, while others feel ordinary.",Neutral
+Movie P,"The runtime is long, but the pacing is acceptable.",Neutral
+Movie Q,The cast performs reasonably well in a familiar story.,Neutral
+Movie R,I have mixed feelings about this film.,Neutral
+Movie S,"The visuals are fine, but the plot is nothing special.",Neutral
+Movie T,An average movie with a few memorable scenes.,Neutral
