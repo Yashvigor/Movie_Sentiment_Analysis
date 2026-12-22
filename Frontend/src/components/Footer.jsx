@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Film, Globe, MessageCircle, Camera, Mail, Heart } from 'lucide-react';
 
-const Footer = () => (
+const Footer =()=> (
   <footer style={{ backgroundColor: 'var(--card-bg)', borderTop: '1px solid var(--border-subtle)', padding: '48px 24px 24px', marginTop: 80 }}>
     <div style={{ maxWidth: 1400, margin: '0 auto' }}>
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(200px,1fr))', gap: 40, marginBottom: 40 }}>
