@@ -6,7 +6,7 @@ const ModelMetrics = require('../models/ModelMetrics');
 const Notification = require('../models/Notification');
 
 // GET /api/analytics/dashboard
-const getDashboardStats = async (req, res) => {
+const getDashboardStats=async (req, res) => {
   try {
     const totalUsers = await User.countDocuments({});
     const totalMovies = await Movie.countDocuments({ totalReviews: { $gt: 0 } });
